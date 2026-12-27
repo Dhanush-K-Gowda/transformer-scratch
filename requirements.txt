@@ -1,0 +1,8 @@
+torch
+datasets
+tokenizers
+transformers
+huggingface-hub
+torchmetrics
+tqdm
+wandb

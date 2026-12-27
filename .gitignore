@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+runs/
+wandb/
+weights/
+*.pt
+.env
+.venv/
